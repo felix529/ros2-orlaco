@@ -1,0 +1,16 @@
+*.swp
+*.asv
+~$*
+*~
+*.bag
+*.pyc
+
+*.tif
+*.tiff
+*.jpg
+*.jpeg
+*.png
+
+build/*
+devel/*
+
