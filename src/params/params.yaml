@@ -3,6 +3,6 @@ orlaco_cam:
 
     gscam_config: "udpsrc port=50004 ! application/x-rtp,encoding-name=JPEG,payload=26 ! rtpjpegdepay ! jpegdec ! videoconvert"
     image_encoding: "rgb8"
-    frame_id: "camera_link"
+    frame_id: "orlaco_cam_link"
     camera_name: "orlaco_emos"
     sync_sink: false

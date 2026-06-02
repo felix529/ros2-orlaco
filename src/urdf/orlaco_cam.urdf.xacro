@@ -1,0 +1,24 @@
+<?xml version="1.0"?>
+
+<robot name="orlaco_cam" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+<xacro:property name="M_PI" value="3.141592653589793"/>
+    <link name="base_link"/>
+
+    <link name="livox_frame"/>
+        
+    <link name="orlaco_cam_link"/>
+
+    <joint name="orlaco_cam_link_joint" type="fixed">
+    <parent link="livox_frame"/>
+    <child link="orlaco_cam_link"/>
+    <origin xyz="-0.20570401539363412 -0.1495873355978467 -0.25737083572089653" rpy="-1.0044291071157332 0.0032893340212370174 -1.5857879549776728"/> 
+    </joint>
+
+    <joint name="livox_frame_joint" type="fixed">
+    <parent link="base_link"/>
+    <child link="livox_frame"/>
+    <origin xyz="0 0 0" rpy="0 ${20/180*M_PI} 0"/>
+    </joint>
+
+</robot>
