@@ -4,7 +4,7 @@ This ROS 2 package is build to publish the data feed of Orlaco Emos industrial c
 ## Prerequisites
 * ROS 2 Humble
 * [gscam2](https://github.com/clydemcqueen/gscam2)
-* (to configure the Orlaco Emos camera: [OCC](https://github.com/Codemonkey1973/OCC), only tested on Windows 10)
+* (to configure the Orlaco Emos camera: [OCC](https://github.com/Codemonkey1973/OCC))
 
 ## Installation
 ### gscam2
@@ -33,17 +33,19 @@ ros2 launch orlaco_wrapper orlaco.launch.py
 
 ## Configuring Orlaco Emos camera
 
-Use the [OCC repository](https://github.com/Codemonkey1973/OCC) to change the IP config or other configurations of the Orlaco Emos camera (only tested on Windows 10).
+Use the [OCC repository](https://github.com/Codemonkey1973/OCC) to change the IP config or other configurations of the Orlaco Emos camera.
+
+To use on Ubuntu run `make` in the downloaded OCC folder. Then in the OCC folder you can use the following commands:
 
 Read all registers of camera under given IP address:
 ```
-.\occ -R : -i [IP address of camera]
+./occ -R : -i [IP address of camera]
 ```
 Write value to specific register, e.g. to change the IP address:
 ```
-.\occ -w [register index]=[value] -i [IP address of camera]
+./occ -w [register index]=[value] -i [IP address of camera]
 ```
 For any other commands, help yourself with:
 ```
-.\occ -h
+./occ -h
 ```
