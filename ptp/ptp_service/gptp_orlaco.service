@@ -1,0 +1,10 @@
+[Unit]
+Description=PTP for Orlaco Emos Camera
+After=network.target
+
+[Service]
+ExecStart=/usr/sbin/ptp4l -f /home/messnix/orlaco_ws_2/src/amt-ros2-orlaco/ptp/ptp_config/orlaco_gptp.conf -i enp0s31f6 -S -m
+Restart=always
+
+[Install]
+WantedBy=multi-user.target
